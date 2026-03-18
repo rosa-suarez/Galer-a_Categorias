@@ -1,0 +1,13 @@
+<h1>Galería personal</h1>
+<h2>Rosa Lizeth Suarez Medina</h2>
+<h3>Filtrar por categoría</h3>
+<button (click)="cambiarCategoria('todas')">Todas</button>
+<button (click)="cambiarCategoria('color')">Color favorito</button>
+<button (click)="cambiarCategoria('comida')">Comida favorita</button>
+<button (click)="cambiarCategoria('pasatiempo')">Mis Pasatiempos</button>
+
+<div class="galeria">
+    <div class="card" *ngFor="let img of imagenesFiltradas()">
+        <img [src]="img.url">
+    </div>
+</div>
